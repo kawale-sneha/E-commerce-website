@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Details</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="../index.html">E-Shop</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navBar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navBar">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS3tiVQlNF2R42a7m2XNg5IUPpHt0nSQKFeDFi0Nu1_74dVmKumXYxqWD5Mc1FFhbkvuJjPlyH17Lhaug077PLSKbuHbM4JEaVv90avgJleheUy38A_cM37" class="img-fluid rounded product-detail-img">
+    </div>
+    <div class="col-md-6">
+      <h2>Smart Watch</h2>
+      <p class="text-muted">High quality smart watch with fitness tracking.</p>
+      <h4 class="text-success product-price">₹1999</h4>
+      <button class="btn btn-primary mt-3"
+        onclick="addToCart('Smart Watch',1999)">
+        Add to Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<footer class="text-center py-3">© 2026 E-Shop</footer>
+
+<script src="../js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

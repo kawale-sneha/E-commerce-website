@@ -1,0 +1,256 @@
+/* =======================
+   GLOBAL STYLES
+======================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+h2, h3, h5 {
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1200px;
+}
+
+/* =======================
+   NAVBAR
+======================= */
+.navbar {
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    margin-left: 10px;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: #ffcc00 !important;
+}
+
+
+
+/* =======================
+   PRODUCT CARDS
+======================= */
+.card {
+    height: 100%;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* =======================
+   PRODUCT IMAGES (NO CROP)
+======================= */
+.card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;     /* prevents cropping */
+    padding: 12px;
+    background-color: #ffffff;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+/* =======================
+   PRODUCT TEXT
+======================= */
+.card-body h5 {
+    font-size: 1rem;
+    margin-bottom: 6px;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: 600;
+    color: #198754;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+.btn {
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-weight: 500;
+}
+
+/* =======================
+   FORMS
+======================= */
+/* Small Interactive Form */
+.form-box {
+  max-width: 380px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.form-box h4 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+/* Button */
+.form-box .btn {
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.form-box .btn:hover {
+  transform: scale(1.03);
+}
+
+/* =======================
+   CART STYLES
+======================= */
+.cart-table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.cart-table th {
+    background-color: #212529;
+    color: white;
+    font-weight: 600;
+    border: none;
+}
+
+.cart-table td {
+    vertical-align: middle;
+}
+
+.cart-total {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #198754;
+}
+
+/* =======================
+   CHECKOUT STYLES
+======================= */
+.checkout-section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.order-summary {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e9ecef;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    background-color: #212529;
+    color: #ffffff;
+    padding: 20px 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+/* =======================
+   PRODUCT DETAIL PAGE
+======================= */
+.product-detail-img {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.product-price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #198754;
+    margin: 20px 0;
+}
+
+/* =======================
+   ANIMATIONS
+======================= */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* =======================
+   CART BADGE
+======================= */
+.cart-badge {
+    background-color: #dc3545;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 220px;
+    }
+
+    .card-img-top {
+        height: 150px;
+        padding: 8px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+    }
+    
+    .checkout-section {
+        padding: 20px;
+    }
+    
+    .product-price {
+        font-size: 1.5rem;
+    }
+}

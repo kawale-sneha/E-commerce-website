@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Products</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- Common Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="../index.html">E-Shop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navBar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navBar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container my-5">
+  <h2 class="text-center mb-4">All Products</h2>
+
+  <div class="row g-4">
+
+    <!-- Product 1 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS3tiVQlNF2R42a7m2XNg5IUPpHt0nSQKFeDFi0Nu1_74dVmKumXYxqWD5Mc1FFhbkvuJjPlyH17Lhaug077PLSKbuHbM4JEaVv90avgJleheUy38A_cM37" class="card-img-top">
+        <div class="card-body">
+          <h5>Smart Watch</h5>
+          <p class="price">₹1999</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('Smart Watch',1999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS1hyRJyiaOE7cTQv7uiwwskL3N7StDKn6ST0UpXoIlW8L1T5-NaH73b-ErtS8k49nHoE2kgGIX4d5fII5Z5y-bOHLhCPKlfJDwrHkOayQdzf4UO24FTvG3KA" class="card-img-top">
+        <div class="card-body">
+          <h5>Wireless Earbuds</h5>
+          <p class="price">₹1499</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('Wireless Earbuds',1499)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT91_rWibhvOGlGByrIxaYhZHoaI0AnZV0j35CJEeWYGW4x9vNLSWFL1lIBUd85aPxxOVY_lFXrSnNNjUXubHDvdE46IRqzbPpz51RalMj5yd5tUsLZXR38" class="card-img-top">
+        <div class="card-body">
+          <h5>Bluetooth Speaker</h5>
+          <p class="price">₹1799</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('Bluetooth Speaker',1799)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRUGPvKmRkJvKGQnOwhyMonETNUd08DJkFbcE5eIt93NZbJu8z3yxsdnQXA7NNGn65WPqepXHYTqxHcC-xPUugPdexP3mY1UHiMpf-4gBD7yE6WlpIp-PkN" class="card-img-top">
+        <div class="card-body">
+          <h5>DSLR Camera</h5>
+          <p class="price">₹35999</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('DSLR Camera',35999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTOf2Xkdk7nipR1leowy9PQg2c81WAL_HLTLC0nUW-U7vCPxR_k6jjpcA0fbhpn2YvWV0TrFFSXmk_uwTnVEGDY9O5hZ5cqLEjmixePmGeBcGOO1eAatVDO2g" class="card-img-top">
+        <div class="card-body">
+          <h5>Laptop Backpack</h5>
+          <p class="price">₹999</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('Laptop Backpack',999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="col-md-4">
+      <div class="card h-100 text-center">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQjBN9jyUd4rdyOZuHOZiUlSbrjk240TH8pHiIAIi5o7-FTiN8fWhV-u4EwH2zNuMu8ai5VmGSfj9DH_vzKRUxI7-tMarmcyoETpxa_KxBtDmjfrJpn5poLKcA" class="card-img-top">
+        <div class="card-body">
+          <h5>Wireless Mouse</h5>
+          <p class="price">₹499</p>
+          <a href="product.html" class="btn btn-outline-secondary btn-sm mb-2">View Details</a><br>
+          <button class="btn btn-primary" onclick="addToCart('Wireless Mouse',499)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="text-center py-3">
+  © 2026 E-Shop
+</footer>
+
+<script src="../js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
